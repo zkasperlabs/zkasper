@@ -156,6 +156,9 @@ cargo run -p zkasper-witness-gen -- --beacon-url http://localhost:5052 epoch-dif
 
 ## Status
 
+zkasper is a reference implementation and a research artifact. It is not
+operated as a service: no SLA, no support, and no external audit.
+
 Done:
 
 - Every stage of the pipeline, as a circuit and as a native implementation.
